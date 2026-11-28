@@ -536,15 +536,17 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
   Durante el Sprint 3, organicé mis actividades de desarrollo de acuerdo con los objetivos establecidos para el backend de WashTrack, dividiendo la implementación del bounded context de Laundry Operations en tareas correspondientes a las capas Domain, Application, Infrastructure e Interfaces. Este enfoque permitió desarrollar progresivamente los modelos de dominio, servicios de aplicación, repositorios, persistencia y endpoints REST, manteniendo una estructura coherente con la arquitectura acordada por el equipo.
 
 Utilicé GitHub para registrar los avances mediante commits descriptivos y gestionar la integración del código a través de la rama feature/LaundryOperations y su respectivo Pull Request. Asimismo, realicé ajustes en las dependencias, configuración de servicios y componentes compartidos para favorecer la compatibilidad con los demás módulos del backend. Estas actividades contribuyeron a mantener una colaboración organizada, facilitar la integración de funcionalidades y cumplir con los objetivos técnicos asignados para el incremento del producto en el Sprint 3.
+        <br>
         <b>Ramos Fuentes Rivera, Adriana Nicole</b><br>
         <em><b>AV1</b></em><br>
         Desarrollé los diferentes componentes del proyecto siguiendo una estructura organizada, comenzando por la definición de la Startup Profile, la identificación de la problemática y los segmentos objetivo, y continuando con el levantamiento y análisis de requerimientos. Para ello, elaboré el análisis competitivo, el diseño, registro y análisis de entrevistas, y las herramientas de Needfinding, como User Personas, User Task Matrix, User Journey Mapping y Empathy Mapping. Además, desarrollé el Big Picture EventStorming y el Ubiquitous Language, permitiendo organizar y consolidar la información obtenida durante el análisis. Estas acciones contribuyeron al cumplimiento progresivo de los objetivos y entregables establecidos para el proyecto.
         <br>
-        <b>Sayago Vidal, Sebastián Leonardo</b><br>
-        <em><b>AV1</b></em><br>
-        Durante el desarrollo del avance colaboré con los integrantes del equipo mediante la coordinación y revisión de los aportes relacionados con el diseño del sistema, buscando que las diferentes partes del proyecto mantuvieran una estructura y enfoque coherentes.
-        Cumplí con las actividades asignadas dentro del plazo establecido y apoyé en la integración de los distintos aportes del equipo para completar el entregable.
-        ...<br>
+        <em><b>TB1</b></em><br>
+        Fomenté un entorno colaborativo e inclusivo y aseguré el cumplimiento de metas mediante la planificación y ejecución responsable de entregables estratégicos para el proyecto. Para fortalecer la cohesión del grupo y la inclusión de cada miembro, lideré la producción del video "About the Team", asegurando que los aportes y el rol de cada integrante quedaran reflejados de forma equitativa. Asimismo, establecí metas claras y planifiqué el trabajo por fases para asumir de punta a punta el desarrollo del frontend de los bounded contexts de Tracking & Notifications y Pickups & Deliveries, cumpliendo a tiempo con la entrega de interfaces funcionales alineadas a las reglas de negocio. Finalmente, mantuve actualizada la Landing Page para reflejar el progreso continuo del equipo, garantizando el cumplimiento de los objetivos colectivos y facilitando la integración técnica del sistema.
+        <br><br>
+        <em><b>AV2</b></em><br>
+        Participé activamente en la planificacion del video about the team y el video about the product, además planifique los horarios para las entrevistas de validación correpondientes a los dos segmentos objetivos. Tambien, contribuí a mantener un entorno de trabajo colaborativo e inclusivo, asegurando el cumplimiento oportuno de la parte de backend del proyecto que se me asigno, el cual fue el bounded context PickupsDeliveries.
+        <br><br>
         <b>Tufiño Argüelles, Luis Angel</b><br>
         <em><b>AV1</b></em><br>
         - Elaboró los Wireframes, Wireflow Diagrams y Mock-ups correspondientes a los principales módulos de WashTrack y de la App Cliente, organizando el avance por pantalla para cumplir con el alcance planteado para AV1.<br>

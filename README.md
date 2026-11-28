@@ -646,25 +646,6 @@ Utilicé GitHub para registrar los avances mediante commits descriptivos y gesti
 <tr>
 
 </tr>
-  <tr>
-    <td rowspan="4" align="center">
-      <img src="assets/SebastiánSayago_Foto.png" alt="Foto de Sebastián" width="500"/>
-    </td>
-    <td><b>Nombre:</b> Sebastián Leonardo Sayago Vidal</td>
-  </tr>
-  <tr>
-    <td><b>Código:</b> U202422642</td>
-  </tr>
-  <tr>
-    <td>
-    <div align="Justify">
-      <b>Descripción:</b><br/>
-       Mi nombre es <b>Sebastián Leonardo Sayago Vidal</b>, estudio Ingeniería de Software en la UPC, estando presente en el 5to ciclo de la carrera.  Me considero una persona responsable al cumplir con mi trabajo asignado en el plazo respectivo. Busco que lo que tenga que hacer, se haga de la forma correcta y tenga una buena presentación y priorizar la calidad de mis resultados. 
-      <br/><br/>
-      Dentro del equipo, participo principalmente en el desarrollo técnico y la documentación del proyecto, apoyando en el diseño de la arquitectura de software, el modelado del sistema y la elaboración de los diagramas correspondientes. También colaboro en la organización y revisión de la documentación técnica, procurando que las propuestas mantengan coherencia con los requerimientos y objetivos de WashTrack.
-      </div>
-    </td>
-  </tr>
 
   <tr>
   </tr>

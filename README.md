@@ -5912,6 +5912,40 @@ La funcionalidad que más valoró fue la visualización de pedidos organizados p
 Finalmente, recomendó automatizar el cálculo del precio al registrar un pedido, tomando en cuenta el servicio seleccionado y la cantidad de prendas. Esta mejora permitiría reducir los cálculos manuales del personal de atención y agilizar el proceso de registro.
 
 ---
+**Entrevista 3:**
+
+**Entrevistador:** Adriana Nicole Ramos Fuentes Rivera
+
+**Datos del entrevistado:**
+
+- **Nombre:** Maribel
+- **Apellidos:** Miranda
+- **Edad:** 55 años
+- **Distrito:** Comas
+- **Timing:** 00:27:04 - 00:49:40
+- **Duración:** 22 minutos y 36 segundos
+
+**Evidencia de la entrevista:**
+
+![Entrevista de Maribel Miranda](assets/img/Chapter5/sprint3/entrevista-maribel-miranda.png)
+
+**Resumen descriptivo:**
+
+La entrevistada Maribel Miranda, propietaria de una lavandería independiente, revisó la Landing Page de WashTrack y comprendió que la plataforma le ayudaría a gestionar mejor su negocio. Hoy su operación depende mucho del trabajo manual de las personas, como el registro de pedidos o las llamadas y respuestas a los clientes. Consideró que el sistema agilizaría estas tareas y reduciría la carga de trabajo de su personal, que así podría atender mejor a los clientes. Destacó que los clientes sabrían en qué momento pueden recoger su ropa y que el pago podría quedar realizado antes.
+
+En cuanto a si la información presentada responde a los problemas de su negocio, señaló que la pérdida de prendas es una dificultad que a veces enfrenta. Cree que un sistema de este tipo evitaría ese problema. Como oportunidad de mejora, sugirió que la página explique con más detalle el procedimiento de registro de pedidos, por ejemplo si existen plantillas. También pidió más detalle sobre cómo se ingresa la información para el seguimiento y para el recojo y envío de pedidos.
+
+Asimismo, manifestó interés en probar la aplicación en su lavandería, ya que considera que agilizaría la recepción de prendas.
+
+En relación con el registro de pedidos, reconoció que llenar las fichas en el sistema le tomaría más tiempo que anotar en un cuaderno, que hoy le parece más rápido. Sin embargo, consideró que a la larga estos registros le facilitarían la gestión de todo el proceso. Además, observó que en la asignación del ciclo de lavado solo están las opciones de algodón y ropa delicada. Recomendó incorporar una opción para lanas y tejidos, porque los clientes suelen traer chompas con pelusa que requieren un lavado diferente.
+
+Sobre la búsqueda de pedidos según su estado (recepción, clasificación, lavado, etc.), indicó que la información está ordenada y es fácil de manejar. Se pueden ver con claridad el número de orden, el nombre del cliente y la fecha de entrega.
+
+La funcionalidad que más valoró fue el seguimiento de pedidos. Le pareció importante para los clientes, porque les permite saber en qué etapa se encuentra su pedido. Para ella, como dueña, lo más útil fue la vista de tarjetas organizadas por etapas, donde los pedidos avanzan de una columna a otra. Así puede comprobar si los pedidos avanzan de acuerdo con las fechas de entrega y si está cumpliendo sus objetivos, lo que le da mayor claridad sobre la operación.
+
+Finalmente, la funcionalidad que menos le gustó fue el registro de pedidos, porque tiene más pasos y llenarlo en una tabla en la computadora le resulta más lento que escribir en un cuaderno. Aun así, reconoció que el cuaderno lleva a errores y hace difícil ubicar una prenda que se haya extraviado o lavado con otro pedido. Por eso concluyó que el sistema le resultaría de mucha ayuda.
+
+---
 
 ### Segundo Segmento: Personas independientes que utilicen el servicio de lavanderías
 
@@ -5925,7 +5959,7 @@ Finalmente, recomendó automatizar el cálculo del precio al registrar un pedido
 - **Apellidos:** Arias
 - **Edad:** 28 años
 - **Distrito:** Comas
-- **Timing:** 00:27:04 - 00:43:22
+- **Timing:** 00:49:40 - 01:06:03
 - **Duración:** 16 minutos y 18 segundos
 
 **Evidencia de la entrevista:**
@@ -5960,7 +5994,7 @@ En general, su evaluación destacó la utilidad del seguimiento digital y las no
 - **Apellidos:** Vargas
 - **Edad:** 19 años
 - **Distrito:** San Miguel
-- **Timing:** 00:43:23 - 00:50:18
+- **Timing:** 01:06:03 - 01:12:59
 - **Duración:** 6 minutos y 55 segundos
 
 **Evidencia de la entrevista:**
@@ -5995,7 +6029,7 @@ En general, la sesión permitió destacar la utilidad de la información de pago
 - **Apellidos:** Mongrut
 - **Edad:** 20 años
 - **Distrito:** Jesús María
-- **Timing:** 00:50:19 - 00:57:54
+- **Timing:** 01:13:00 - 01:20:35
 - **Duración:** 7 minutos y 35 segundos
 
 **Evidencia de la entrevista:**

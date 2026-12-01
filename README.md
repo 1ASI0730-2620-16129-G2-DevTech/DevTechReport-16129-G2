@@ -478,6 +478,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         Participé en el desarrollo de la primera versión del Frontend Web Application para el Sprint 2, asumiendo la responsabilidad principal del módulo de Order Management que es la creación, consulta y organización de pedidos, asegurando la correcta integración de las vistas y componentes alineados con las User Stories y los bounded contexts del proyecto WashTrack.<br>
         <em><b>AV2</b></em><br>
        Participé en el desarrollo y planificación del Sprint 3 para WashTrack, liderando como Aspect Leader el módulo de <b>Order Management</b>. Me encargué del diseño, estructuración y desarrollo de los flujos e interfaz de gestión de pedidos en la plataforma, coordinando con el equipo de TechNova la correcta integración de las vistas, la asignación de responsabilidades y la consistencia visual y funcional del sistema conforme a los requerimientos del curso.<br>
+      <em><b>TB2</b></em><br>
+       Participé en la planificación, desarrollo y cierre del Sprint 4 para WashTrack, liderando como Aspect Leader la <b>resolución de alertas IoT y mantenimiento de equipos</b>, el <b>seguimiento en tiempo real de envíos a domicilio</b> y la <b>administración de preferencias y centro de notificaciones</b>. Me encargué de la coordinación del equipo DevTech, la redistribución equitativa de tareas y la revisión final de la documentación e integración entre el frontend en Vue 3 y los Web Services en ASP.NET Core, asegurando la estabilidad en producción y la consistencia funcional del sistema conforme a los requerimientos del curso.<br>
         ...<br>
         <b>Ramirez Gutierrez, Gabriel</b><br>
         <em><b>AV1</b></em><br>
@@ -526,6 +528,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         Gestioné y ajusté el Product Backlog del proyecto, estructurando un total de 38 historias de usuario actualizadas para la fase de desarrollo web. Asimismo, participé en la planificación del Sprint 2, estableciendo las metas, los bounded contexts y organizando las tareas de integración visual para el equipo TechNova<br>
         <em><b>AV2</b></em><br>
         Participé activamente en la planificación y gestión de tareas para el Sprint 3 de WashTrack, colaborando en la organización de los aspectos técnicos del equipo y asumiendo el rol de Aspect Leader en el módulo de Order Management. Contribuí a mantener un entorno de trabajo colaborativo e inclusivo, asegurando el cumplimiento oportuno de los objetivos de diseño y desarrollo frontend establecidos para esta etapa del proyecto.<br>
+        <em><b>TB2</b></em><br>
+        Fomenté un entorno colaborativo e inclusivo en el equipo <b>DevTech</b> durante el cierre del Sprint 4 de WashTrack, promoviendo una comunicación abierta y el apoyo mutuo entre los integrantes activos para redistribuir las cargas de trabajo tras la inactividad de un miembro. Participé en el establecimiento de metas del sprint (<b>US-040 a US-045</b>), la planificación de tareas en el Sprint Backlog de Trello y la asignación de responsabilidades en la <i>Leadership-and-Collaboration Matrix</i>. Asimismo, coordiné las revisiones de Pull Requests bajo GitFlow y lideré la integración de funcionalidades clave y el despliegue final en producción, asegurando el cumplimiento oportuno de los objetivos planteados para el Release Review.<br>
         ...<br>
         <b>Ramirez Gutierrez, Gabriel</b><br>
         <em><b>AV1</b></em><br>

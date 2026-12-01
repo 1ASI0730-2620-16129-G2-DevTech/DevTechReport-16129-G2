@@ -5772,6 +5772,41 @@ En esta sección, se establecen los aspectos clave del *Aspect Leaders and Colla
 | **Ramos Fuentes Rivera, Adriana** | `adriana832` | C | **L** | **L** | C | C |
 | **Tufiño Argüelles, Luis Angel** | `LuisTufino2` | - | - | - | - | - |
 
+##### 5.2.4.3. Sprint Backlog 4
+
+El Sprint 4 tiene como objetivo consolidar la operación, trazabilidad y cierre del ciclo de servicio de WashTrack sobre la API RESTful con ASP.NET Core y Entity Framework Core, persistiendo los cambios en MySQL y conectando las nuevas vistas y flujos del frontend con los servicios reales, manteniendo la autenticación en IAM y los endpoints documentados con Swagger/OpenAPI. Para ello, las User Stories del Sprint Planning 4 (US040 a US045) se descomponen en Engineering Tasks de 4 a 8 horas, organizadas por las capas de cada bounded context (Domain, Application, Infrastructure e Interfaces REST) y una tarea de integración con el frontend, asignadas según la Leadership-and-Collaboration Matrix de la sección 5.2.4.2.
+
+El backlog incluye además tareas técnicas sin User Story asociada, necesarias para la estabilización, corrección de bugs, optimización de consultas, seguridad, documentación y despliegue final de la versión; ninguna de ellas suma a los Story Points del Sprint. El seguimiento se realiza en Trello, donde cada tarjeta corresponde a una Engineering Task con la etiqueta de su bounded context y avanza por las listas To-do, In-Process, To-Review y Done.
+
+<div align="center">
+  <img src="assets/Trello4.png" alt="Tablero del Sprint Backlog 4 en Trello" width="100%" />
+  <br />
+  <em>Figura. Tablero del Sprint Backlog 4 en Trello.</em>
+</div>
+
+<p></p>
+
+* **URL del tablero del Sprint Backlog 4:** [Sprint Backlog 4](https://trello.com/b/D9hFMU46/sprint-backlog-4)
+
+La siguiente tabla presenta las User Stories asignadas al Sprint 4, las Engineering Tasks resultantes de su descomposición y las Engineering Tasks técnicas que no tienen una User Story asociada, junto con el estado de cada una al momento de la elaboración del informe.
+
+| Sprint # | Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status (To-do / In-Process / To-Review / Done) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Sprint 4 | US-040 | Resolver alertas predictivas IoT y registrar mantenimiento de equipos | ET47 | Implementar dominio, persistencia y endpoints REST de resolución de alertas IoT | Implementar las entidades de alerta y mantenimiento en Laundry Operations, su persistencia en MySQL con EF Core y los endpoints REST para registrar acciones correctivas y actualizar el estado del equipo. | 7 | Pérez Vásquez, Ariana Valeria / Ramirez Gutierrez, Gabriel | Done |
+| Sprint 4 | US-040 | Resolver alertas predictivas IoT y registrar mantenimiento de equipos | ET48 | Desarrollar panel de atención de alertas IoT y bloqueo de equipos en mantenimiento | Implementar la vista de detalle de alertas IoT, el formulario de registro de mantenimiento, la validación de bloqueo en asignación de lavadoras y la actualización en tiempo real del contador del Dashboard. | 6 | Pérez Vásquez, Ariana Valeria | Done |
+| Sprint 4 | US-041 | Monitorear en tiempo real el envío a domicilio del pedido | ET49 | Implementar seguimiento en tiempo real del reparto a domicilio | Implementar el servicio de seguimiento del estado de reparto (OrderOnTheWay), el cálculo de tiempo estimado de llegada y los endpoints de actualización de incidencias de entrega en Pickups & Deliveries. | 7 | Pérez Vásquez, Ariana Valeria / Ramos Fuentes Rivera, Adriana | To-Review |
+| Sprint 4 | US-041 | Monitorear en tiempo real el envío a domicilio del pedido | ET50 | Integrar vista de mapa/stepper y gestión de incidencias de entrega | Desarrollar en el frontend el stepper de progreso de envío, la visualización de dirección y tiempo estimado, y el flujo de reprogramación ante ausencia del cliente en el domicilio. | 6 | Ramos Fuentes Rivera, Adriana / Pérez Vásquez, Ariana Valeria | To-Review |
+| Sprint 4 | US-042 | Gestionar incidencias con prendas y notificar al cliente | ET51 | Implementar dominio y persistencia de incidencias con prendas | Implementar el agregado y entidades de incidencias vinculadas a Order Management, los estados (Abierta, En revisión, Resuelta) y su repositorio en Entity Framework Core. | 6 | Ramirez Gutierrez, Gabriel | In-Process |
+| Sprint 4 | US-042 | Gestionar incidencias con prendas y notificar al cliente | ET52 | Implementar endpoints REST de registro y resolución de incidencias | Desarrollar los controladores REST para registrar, consultar y cerrar incidencias, integrando el envío automático de notificaciones al cliente en Tracking & Notifications. | 6 | Ramirez Gutierrez, Gabriel / Ramos Fuentes Rivera, Adriana | In-Process |
+| Sprint 4 | US-042 | Gestionar incidencias con prendas y notificar al cliente | ET53 | Desarrollar vista de gestión y seguimiento de incidencias en frontend | Implementar la interfaz para que el encargado registre y actualice incidencias de prendas, así como la visualización del historial de incidencias en el detalle del pedido del cliente. | 5 | Ramos Fuentes Rivera, Adriana | In-Process |
+| Sprint 4 | US-043 | Calificar el servicio recibido al finalizar el pedido | ET54 | Implementar módulo de calificación del servicio y validación de pedido entregado | Implementar el modelo, endpoint REST y componente visual de puntuación (1 a 5 estrellas) y comentarios, restringiendo su habilitación exclusivamente a pedidos en estado Entregado y evitando duplicados. | 6 | Ramirez Gutierrez, Gabriel / Pérez Vásquez, Ariana Valeria | In-Process |
+| Sprint 4 | US-044 | Exportar reportes operativos y financieros por rango de fechas | ET55 | Implementar exportación de reportes operativos y financieros en Excel/PDF | Desarrollar los servicios y endpoints de consulta agregada de pedidos, ingresos y pagos por rango de fechas, generando archivos exportables en formato Excel y PDF. | 7 | Ramirez Gutierrez, Gabriel | To-do |
+| Sprint 4 | US-044 | Exportar reportes operativos y financieros por rango de fechas | ET56 | Desarrollar vista de filtros y descarga de reportes por rango de fechas | Implementar la interfaz de selección de periodos (día, semana, mes y personalizado), validación de rangos sin registros y descarga directa de los reportes desde el panel administrativo. | 5 | Ramirez Gutierrez, Gabriel / Pérez Vásquez, Ariana Valeria | To-do |
+| Sprint 4 | US-045 | Administrar preferencias de notificaciones y centro de avisos | ET57 | Implementar gestión de preferencias de notificación del usuario | Implementar la entidad de preferencias de aviso, su persistencia en MySQL y los endpoints REST en Tracking & Notifications para configurar alertas por etapa de pedido o equipo. | 5 | Pérez Vásquez, Ariana Valeria | To-do |
+| Sprint 4 | - | Tarea técnica | ET59 | Realizar pruebas de integración end-to-end y validación de endpoints en Swagger | Ejecutar pruebas integrales de los flujos del Sprint 4 entre el frontend y la API REST, verificando códigos de respuesta, autorización con JWT y documentación actualizada en Swagger/OpenAPI. | 6 | Pérez Vásquez, Ariana Valeria / Ramirez Gutierrez, Gabriel | To-do |
+| Sprint 4 | - | Tarea técnica | ET60 | Desplegar versión final de Web Services y frontend en producción | Configurar variables de entorno finales, aplicar migraciones pendientes en la base de datos MySQL y desplegar la versión estable del backend y frontend de WashTrack. | 5 | Pérez Vásquez, Ariana Valeria / Ramos Fuentes Rivera, Adriana | To-do |
+
+
 
 ### 5.3. Validation Interviews
 

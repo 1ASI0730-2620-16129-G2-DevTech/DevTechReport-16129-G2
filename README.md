@@ -5774,7 +5774,7 @@ En esta sección, se establecen los aspectos clave del *Aspect Leaders and Colla
 | **Pérez Vásquez, Ariana Valeria** | `ArianaPerez34` | **L** | **L** | C | C | **L** |
 | **Ramirez Gutierrez, Gabriel** | `GabrielRamirez06` | C | C | **L** | **L** | C |
 | **Ramos Fuentes Rivera, Adriana** | `adriana832` | C | **L** | **L** | C | C |
-| **Tufiño Argüelles, Luis Angel** | `LuisTufino2` | - | - | - | - | - |
+
 
 ##### 5.2.4.3. Sprint Backlog 4
 

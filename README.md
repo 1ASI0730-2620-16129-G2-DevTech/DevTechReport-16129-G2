@@ -6243,6 +6243,12 @@ En la tabla de Pagos, para ver el detalle hay que hacer doble clic sobre la fila
 **Recomendación:**
 Abrir el detalle con un solo clic y agregar un botón "Ver detalle" al final de cada fila, igual que en la pantalla de Seguimiento.
 
+#### 5.2.4. Sprint 4
+
+En esta sección se documenta y evidencia el cierre del ciclo de desarrollo, validación y despliegue correspondiente al **Sprint 4** del proyecto **WashTrack**, realizado por el equipo **DevTech** para la entrega final. Bajo el marco de trabajo ágil **Scrum** y siguiendo la arquitectura basada en **Domain-Driven Design (DDD)**, este último incremento se enfocó en consolidar la integración completa entre la **Landing Page**, la **Web Application** (desarrollada en Vue.js y PrimeVue) y los **RESTful Web Services** (implementados en C# con ASP.NET Core, Entity Framework Core y persistencia en MySQL en la nube), incorporando además la conexión con servicios externos de terceros y el refinamiento final de las funcionalidades priorizadas en el Product Backlog.
+
+Asimismo, durante este sprint se atendieron las observaciones y oportunidades de mejora identificadas en las entrevistas de validación y evaluaciones heurísticas previas, garantizando el cumplimiento de los atributos de calidad, diseño responsive, accesibilidad e internacionalización (**i18n** en inglés y español). A continuación, se presentan los artefactos de planificación, la matriz de líderes y colaboradores por aspecto, el **Sprint Backlog 4**, así como las evidencias de desarrollo, ejecución, documentación OpenAPI de los servicios, despliegue final en producción y los hallazgos de colaboración del equipo.
+
 ### 5.4. Video About-the-Product
 
 <p align="justify">

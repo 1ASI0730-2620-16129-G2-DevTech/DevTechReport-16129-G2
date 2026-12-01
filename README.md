@@ -496,6 +496,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <em><b>AV2</b></em><br>
         Desarrollé el backend del bounded context PickupsDeliveries siguiendo la arquitectura DDD acordada por el equipo. Definí las entidades, los servicios y los endpoints que luego consume el frontend. También tomé la iniciativa de producir el video About the Product y el video About the Team, con lo que contribuí a la presentación del proyecto y a mostrar el trabajo de todos los integrantes.
         <br>
+        <em><b>TB2</b></em><br>
+        Durante el sprint asumí un rol de liderazgo compartido. Elaboré las secciones Development Evidence for Sprint Review, Services Documentation Evidence for Sprint Review y Team Collaboration Insights during Sprint, y con ese trabajo articulé y presenté los avances técnicos y documentales de todos los integrantes. Para hacerlo tuve que estar en contacto constante con mis compañeros, comprender lo que cada uno aportaba y traducirlo en evidencia clara del progreso conjunto. Además, recolecté, edité y uní los videos del equipo en un solo producto final, lo que me permitió integrar las contribuciones individuales y asegurar que el trabajo de cada miembro quedara representado. Estas acciones me ayudaron a alcanzar la competencia porque ejercí un liderazgo basado en la colaboración y no en la imposición. Por lo que, guié al equipo hacia un resultado común, reconocí el valor de cada aporte y asumí la responsabilidad de consolidar el trabajo grupal.
+        <br>
       </td>
       <td>
         <b>AV1</b><br>
@@ -537,6 +540,9 @@ Utilicé GitHub para registrar los avances mediante commits descriptivos y gesti
         <br><br>
         <em><b>AV2</b></em><br>
         Participé activamente en la planificacion del video about the team y el video about the product, además planifique los horarios para las entrevistas de validación correpondientes a los dos segmentos objetivos. Tambien, contribuí a mantener un entorno de trabajo colaborativo e inclusivo, asegurando el cumplimiento oportuno de la parte de backend del proyecto que se me asigno, el cual fue el bounded context PickupsDeliveries.
+        <br><br>
+        <em><b>TB2</b></em><br>
+        También contribuí de manera directa a organizar el trabajo del equipo. Me encargué de dividir las tareas tomando en cuenta las fortalezas y la disponibilidad de cada integrante, para que todos participaran de forma equitativa y se sintieran parte activa del proyecto. Planifiqué los tiempos de entrega con plazos realistas y alineados con los objetivos del sprint, lo que nos permitió avanzar de forma ordenada y anticipar posibles retrasos. Al documentar los Team Collaboration Insights, reflexioné sobre la dinámica del grupo e identifiqué las prácticas de comunicación y coordinación que favorecieron un ambiente de trabajo inclusivo. Gracias a esta planificación y a la recolección oportuna de los insumos para el video final, el equipo cumplió los objetivos en los plazos establecidos. Así demostré mi capacidad para fijar metas, organizar tareas y llevarlas a término en un entorno colaborativo.
         <br><br>
       <br>
       </td>

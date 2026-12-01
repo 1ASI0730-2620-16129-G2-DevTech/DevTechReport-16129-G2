@@ -5726,7 +5726,40 @@ En esta sección se documenta y evidencia el cierre del ciclo de desarrollo, val
 
 Asimismo, durante este sprint se culminaron las entrevistas de validación, se finalizaron los videos **About-the-Product** y **About-the-Team**, y se actualizó la **Landing Page** con la información vigente de los integrantes del equipo y las nuevas versiones de los videos. Del mismo modo, se verificó y estabilizó el despliegue en producción para corregir las incidencias detectadas en la entrega previa, garantizando el cumplimiento de los atributos de calidad, diseño responsivo (*Responsive Web Design*), accesibilidad (**a11y**) e internacionalización (**i18n** en inglés y español). A continuación, se presentan los artefactos de planificación, la matriz de líderes y colaboradores por aspecto, el **Sprint Backlog 4**, así como las evidencias de desarrollo, ejecución, documentación OpenAPI de los servicios, despliegue final en producción y los hallazgos de colaboración del equipo.
 
-##### 5.2.4.1. 
+##### 5.2.4.1. Sprint Planning 4
+
+El Sprint Planning 4 tuvo como finalidad establecer el objetivo del cuarto y último Sprint, consolidar la integración final de la plataforma **WashTrack** para el entregable **TB2 - Release Review** y organizar las actividades de cierre pendientes del Product Backlog. Para ello, se priorizaron las tareas de revisión integral de los demás *bounded contexts*, la verificación y estabilización del despliegue en producción, la culminación de las entrevistas de validación, la finalización de los videos *About-the-Product* y *About-the-Team*, y la actualización de la *Landing Page* con los integrantes vigentes y las nuevas versiones de los videos.
+
+A diferencia de los primeros incrementos centrados únicamente en la construcción inicial de componentes, durante este periodo el equipo trabajó de manera paralela en la estabilización técnica *end-to-end* (conectando la *Landing Page*, la *Web Application* y los *RESTful Web Services* con persistencia en la nube) y en el cierre de los artefactos de validación y documentación del proyecto.
+
+##### Resumen del Sprint Planning Meeting
+
+| Elemento | Información |
+| :--- | :--- |
+| **Sprint #** | Sprint 4 |
+| **Date** | `[28/11/2026]` |
+| **Prepared By** | Pérez Vásquez, Ariana Valeria |
+| **Attendees** | Pérez Vásquez, Ariana Valeria / Ramirez Gutierrez, Gabriel / Ramos Fuentes Rivera, Adriana Nicole|
+| **Sprint 3 Review Summary** | Se revisó el incremento correspondiente al Sprint 3, validando la implementación base de los *bounded contexts* y la conexión inicial entre el frontend y los servicios backend. Asimismo, se identificaron fallas en el despliegue (*deploy*) de la entrega previa y tareas pendientes de integración y validación que fueron trasladadas al cierre del Sprint 4. |
+| **Sprint 3 Retrospective Summary** | El equipo identificó la necesidad de verificar con anticipación el despliegue en producción para evitar incidencias en la entrega final, así como redistribuir las tareas pendientes de revisión de *bounded contexts*, entrevistas de validación, edición de videos y actualización de la *Landing Page* entre los integrantes activos. |
+| **Sprint 4 Goal** | Consolidar y estabilizar la versión final de **WashTrack** para el **Release Review**, asegurando la revisión de los *bounded contexts*, la corrección y verificación del despliegue en producción, la culminación de las entrevistas de validación, la finalización de los videos *About-the-Product* y *About-the-Team* y la actualización de la *Landing Page*. |
+| **Sprint 4 Velocity** | 32 Story Points |
+| **Sum of Story Points** | 32 Story Points |
+
+##### User Stories seleccionadas
+
+Para el Sprint 4 se seleccionaron las User Stories correspondientes a las funcionalidades de cierre, operación y seguimiento de **WashTrack**:
+
+| ID | User Story | Propósito dentro del Sprint |
+| :--- | :--- | :--- |
+| **US040** | **Resolver alertas predictivas IoT y registrar mantenimiento de equipos** | Permitir que el dueño de lavandería revise alertas activas de equipos, registre acciones correctivas o mantenimiento y bloquee el uso de máquinas no operativas para asegurar la continuidad del servicio. |
+| **US041** | **Monitorear en tiempo real el envío a domicilio del pedido** | Brindar al cliente visibilidad del avance del reparto, tiempo estimado de llegada y gestión de incidencias de entrega cuando su pedido está en camino a su domicilio. |
+| **US042** | **Gestionar incidencias con prendas y notificar al cliente** | Facilitar que el encargado de lavandería registre, dé seguimiento y resuelva incidencias en prendas manteniendo informado al cliente durante todo el proceso. |
+| **US043** | **Calificar el servicio recibido al finalizar el pedido** | Permitir que el cliente registre su valoración y comentarios una vez entregado el pedido para medir la satisfacción del servicio sin duplicar calificaciones. |
+| **US044** | **Exportar reportes operativos y financieros por rango de fechas** | Habilitar al dueño de lavandería para filtrar y descargar reportes de pedidos, ingresos y pagos en un periodo determinado para su control operativo y contable. |
+| **US045** | **Administrar preferencias de notificaciones y centro de avisos** | Permitir que clientes y encargados consulten sus avisos recientes, los marquen como leídos y configuren sus preferencias de notificación según sus necesidades. |
+
+El objetivo del Sprint se encuentra enfocado en consolidar la experiencia operativa y de seguimiento, ya que el incremento esperado no consiste únicamente en añadir vistas o controles, sino en entregar un flujo completo donde **propietarios, encargados y clientes puedan operar con mayor trazabilidad, resolver incidencias de forma oportuna y cerrar el ciclo del servicio con confianza**.
 
 
 ### 5.3. Validation Interviews

@@ -43,7 +43,6 @@ Proyecto
 u20241D338&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Pérez Vásquez, Ariana Valeria<br>
 u202416053&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ramirez Gutierrez, Gabriel<br>
 u202018427&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ramos Fuentes Rivera, Adriana Nicole<br>
-u202216240&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tufiño Argüelles, Luis Angel<br>
 </p>
 <br>
 
@@ -72,7 +71,7 @@ u202216240&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tufiño Ar
 | **AV1** | 28/08/2026 | Pérez Vásquez, Ariana Valeria<br><br>Ramirez Gutierrez, Gabriel<br><br>Ramos Fuentes Rivera, Adriana Nicole<br><br>Sayago Vidal, Sebastián Leonardo<br><br>Tufiño Argüelles, Luis Angel | **Capítulo I: Introducción**<br>1.1. Startup Profile<br>1.1.1. Descripción de la Startup<br>1.1.2. Perfiles de integrantes del equipo<br>1.2. Solution Profile<br>1.2.1. Antecedentes y problemática<br>1.2.2. Lean UX Process<br>1.2.2.1. Lean UX Problem Statements<br>1.2.2.2. Lean UX Assumptions<br>1.2.2.3. Lean UX Hypothesis Statements<br>1.2.2.4. Lean UX Canvas<br>1.3. Segmentos objetivo<br><br>**Capítulo II: Requirements Elicitation & Analysis**<br>2.1. Competidores<br>2.1.1. Análisis competitivo<br>2.1.2. Estrategias y tácticas frente a competidores<br>2.2. Entrevistas<br>2.2.1. Diseño de entrevistas<br>2.2.2. Registro de entrevistas<br>2.2.3. Análisis de entrevistas<br>2.3. Needfinding<br>2.3.1. User Personas<br>2.3.2. User Task Matrix<br>2.3.3. User Journey Mapping<br>2.3.4. Empathy Mapping<br>2.4. Big Picture EventStorming<br>2.5. Ubiquitous Language<br><br>**Capítulo III: Requirements Specification**<br>3.1. User Stories<br>3.2. Impact Mapping<br>3.3. Product Backlog<br><br>**Capítulo IV: Product Design**<br>4.1. Style Guidelines<br>4.1.1. General Style Guidelines<br>4.1.2. Web Style Guidelines<br>4.2. Information Architecture<br>4.2.1. Organization Systems<br>4.2.2. Labeling Systems<br>4.2.3. SEO Tags and Meta Tags<br>4.2.4. Searching Systems<br>4.2.5. Navigation Systems<br>4.3. Landing Page UI Design<br>4.3.1. Landing Page Wireframe<br>4.3.2. Landing Page Mock-up<br>4.4. Web Applications UX/UI Design<br>4.4.1. Web Applications Wireframes<br>4.4.2. Web Applications Wireflow Diagrams<br>4.4.2. Web Applications Mock-ups<br>4.4.3. Web Applications User Flow Diagrams<br>4.5. Web Applications Prototyping<br>4.6. Domain-Driven Software Architecture<br>4.6.1. Design-Level EventStorming<br>4.6.2. Software Architecture Context Diagram<br>4.6.3. Software Architecture Container Diagrams<br>4.6.4. Software Architecture Components Diagrams<br>4.7. Software Object-Oriented Design<br>4.7.1. Class Diagrams<br>4.8. Database Design<br>4.8.1. Database Diagrams<br><br>**Capítulo V: Product Implementation, Validation & Deployment**<br>5.1. Software Configuration Management<br>5.1.1. Software Development Environment Configuration<br>5.1.2. Source Code Management<br>5.1.3. Source Code Style Guide & Conventions<br>5.1.4. Software Deployment Configuration<br>5.2. Landing Page, Services & Applications Implementation<br>5.2.1. Sprint 1<br>5.2.1.1. Sprint Planning 1<br>5.2.1.2. Aspect Leaders and Collaborators<br>5.2.1.3. Sprint Backlog 1<br>5.2.1.4. Development Evidence for Sprint Review<br>5.2.1.5. Execution Evidence for Sprint Review<br>5.2.1.6. Services Documentation Evidence for Sprint Review<br>5.2.1.7. Software Deployment Evidence for Sprint Review<br>5.2.1.8. Team Collaboration Insights during Sprint |
 | **TB1** | 08/10/2026 | Pérez Vásquez, Ariana Valeria<br><br>Ramirez Gutierrez, Gabriel<br><br>Ramos Fuentes Rivera, Adriana Nicole<br><br>Sayago Vidal, Sebastián Leonardo<br><br>Tufiño Argüelles, Luis Angel | 5.2.2. Sprint 2<br>5.2.2.1. Sprint Planning 2<br>5.2.2.2. Aspect Leaders and Collaborators<br>5.2.2.3. Sprint Backlog 2<br>5.2.2.4. Development Evidence for Sprint Review<br>5.2.2.5. Execution Evidence for Sprint Review<br>5.2.2.6. Services Documentation Evidence for Sprint Review<br>5.2.2.7. Software Deployment Evidence for Sprint Review<br>5.2.2.8. Team Collaboration Insights during Sprint |
 | **AV2** | 15/11/2026 | Pérez Vásquez, Ariana Valeria<br><br>Ramirez Gutierrez, Gabriel<br><br>Ramos Fuentes Rivera, Adriana Nicole<br><br>Tufiño Argüelles, Luis Angel | 5.2.3. Sprint 3<br>5.2.3.1. Sprint Planning 3<br>5.2.3.2. Aspect Leaders and Collaborators<br>5.2.3.3. Sprint Backlog 3<br>5.2.3.4. Development Evidence for Sprint Review<br>5.2.3.5. Execution Evidence for Sprint Review<br>5.2.3.6. Services Documentation Evidence for Sprint Review<br>5.2.3.7. Software Deployment Evidence for Sprint Review<br>5.2.3.8. Team Collaboration Insights during Sprint |
-
+| **TB2** | 01/12/2026 | Pérez Vásquez, Ariana Valeria<br><br>Ramirez Gutierrez, Gabriel<br><br>Ramos Fuentes Rivera, Adriana Nicole<br> | 5.2.4. Sprint 4<br>5.2.4.1. Sprint Planning 4<br>5.2.4.2. Aspect Leaders and Collaborators<br>5.2.4.3. Sprint Backlog 4<br>5.2.4.4. Development Evidence for Sprint Review<br>5.2.4.5. Execution Evidence for Sprint Review<br>5.2.4.6. Services Documentation Evidence for Sprint Review<br>5.2.4.7. Software Deployment Evidence for Sprint Review<br>5.2.4.8. Team Collaboration Insights during Sprint |
 <div style="page-break-after: always;"></div>
 
 ---
@@ -490,7 +489,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <em><b>AV2</b></em><br>
         Durante el Sprint 3, asumí la responsabilidad del desarrollo del bounded context de Laundry Operations en el backend de WashTrack, contribuyendo a la implementación de una arquitectura basada en Domain-Driven Design (DDD). Desarrollé los componentes del Domain Model, incluyendo Value Objects, Commands, Queries, repositorios y eventos de dominio relacionados con la gestión de pedidos, recursos y ciclos de lavado. Asimismo, implementé los Command Services y Query Services de la capa Application, los mecanismos de persistencia de Infrastructure y los endpoints REST para exponer las funcionalidades del módulo.
 
-  También contribuí al desarrollo de componentes compartidos del backend, incluyendo configuraciones de persistencia, manejo de errores y convenciones de rutas. Finalmente, coordiné la integración de mis avances con la estructura general del proyecto mediante ramas de desarrollo y Pull Requests, facilitando la incorporación del módulo de Laundry Operations junto con los demás bounded contexts implementados por el equipo.
+  También contribuí al desarrollo de componentes compartidos del backend, incluyendo configuraciones de persistencia, manejo de errores y convenciones de rutas. Finalmente, coordiné la integración de mis avances con la estructura general del proyecto mediante ramas de desarrollo y Pull Requests, facilitando la incorporación del módulo de Laundry Operations junto con los demás bounded contexts implementados por el equipo.<br>
         <b>Ramos Fuentes Rivera, Adriana Nicole</b><br>
         <em><b>AV1</b></em><br>
         Participé en el desarrollo de los entregables relacionados con la definición de la startup y la solución, elaborando el Startup Profile, los perfiles de los integrantes del equipo y el Solution Profile. Asimismo, desarrollé el análisis de antecedentes y problemática mediante el Lean UX Process, incluyendo los Problem Statements, Assumptions, Hypothesis Statements y Lean UX Canvas. Complementé este trabajo con el análisis de competidores, entrevistas y técnicas de Needfinding, como User Personas, User Task Matrix, User Journey Mapping y Empathy Mapping. Finalmente, trabajé en la construcción del Big Picture EventStorming y el Ubiquitous Language, aportando estos resultados al desarrollo conjunto del proyecto y facilitando una visión compartida de la solución y de las necesidades de los usuarios.<br><br>
@@ -499,14 +498,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <em><b>AV2</b></em><br>
         Desarrollé el backend del bounded context PickupsDeliveries siguiendo la arquitectura DDD acordada por el equipo. Definí las entidades, los servicios y los endpoints que luego consume el frontend. También tomé la iniciativa de producir el video About the Product y el video About the Team, con lo que contribuí a la presentación del proyecto y a mostrar el trabajo de todos los integrantes.
         <br>
-        <b>Tufiño Argüelles, Luis Angel</b><br>
-        <em><b>AV1</b></em><br>
-        - Propuso y sustentó ante el equipo los criterios de usabilidad y arquitectura de información aplicados en el diseño de las pantallas de WashTrack (Dashboard, Pedidos, Clientes, Pagos), argumentando cada decisión con heurísticas de Nielsen y principios de Gestalt.<br>
-        - Lideró la identificación de los User Goals a partir de los User Persona del proyecto, coordinando con el equipo la priorización de los flujos por segmento (Propietario de lavandería y Cliente).<br>
-        <em><b>TB1</b></em><br>
-        En el Sprint 2 asumí la responsabilidad del bounded context de Subscription &amp; Payment en la primera versión del frontend de WashTrack, desarrollando el catálogo de pagos, el flujo de registro de pagos y la validación de sus identificadores. Además, propuse e implementé componentes compartidos que adoptaron los demás módulos, como la barra de búsqueda del encabezado, el algoritmo Merge Sort, los helpers de búsqueda y los estilos comunes de los tableros, lo que dio una experiencia uniforme a toda la aplicación. También lideré la integración de los módulos del equipo en una sola versión del frontend y configuré su despliegue en Render.<br>
-        <em><b>AV2</b></em><br>
-        Durante el Sprint 3 lideré el bounded context de Subscription &amp; Payment: desarrollé en el backend los módulos de Payments y Subscriptions aplicando Domain-Driven Design y actualicé el frontend de este bounded context para que consuma la API. Además, creé la base de datos MySQL en la nube que utiliza el equipo y actualicé la Landing Page.
+        <em><b>TB2</b></em><br>
+        Durante el sprint asumí un rol de liderazgo compartido. Elaboré las secciones Development Evidence for Sprint Review, Services Documentation Evidence for Sprint Review y Team Collaboration Insights during Sprint, y con ese trabajo articulé y presenté los avances técnicos y documentales de todos los integrantes. Para hacerlo tuve que estar en contacto constante con mis compañeros, comprender lo que cada uno aportaba y traducirlo en evidencia clara del progreso conjunto. Además, recolecté, edité y uní los videos del equipo en un solo producto final, lo que me permitió integrar las contribuciones individuales y asegurar que el trabajo de cada miembro quedara representado. Estas acciones me ayudaron a alcanzar la competencia porque ejercí un liderazgo basado en la colaboración y no en la imposición. Por lo que, guié al equipo hacia un resultado común, reconocí el valor de cada aporte y asumí la responsabilidad de consolidar el trabajo grupal.
+        <br>
       </td>
       <td>
         <b>AV1</b><br>
@@ -540,23 +534,20 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
   Durante el Sprint 3, organicé mis actividades de desarrollo de acuerdo con los objetivos establecidos para el backend de WashTrack, dividiendo la implementación del bounded context de Laundry Operations en tareas correspondientes a las capas Domain, Application, Infrastructure e Interfaces. Este enfoque permitió desarrollar progresivamente los modelos de dominio, servicios de aplicación, repositorios, persistencia y endpoints REST, manteniendo una estructura coherente con la arquitectura acordada por el equipo.
 
 Utilicé GitHub para registrar los avances mediante commits descriptivos y gestionar la integración del código a través de la rama feature/LaundryOperations y su respectivo Pull Request. Asimismo, realicé ajustes en las dependencias, configuración de servicios y componentes compartidos para favorecer la compatibilidad con los demás módulos del backend. Estas actividades contribuyeron a mantener una colaboración organizada, facilitar la integración de funcionalidades y cumplir con los objetivos técnicos asignados para el incremento del producto en el Sprint 3.
+        <br>
         <b>Ramos Fuentes Rivera, Adriana Nicole</b><br>
         <em><b>AV1</b></em><br>
         Desarrollé los diferentes componentes del proyecto siguiendo una estructura organizada, comenzando por la definición de la Startup Profile, la identificación de la problemática y los segmentos objetivo, y continuando con el levantamiento y análisis de requerimientos. Para ello, elaboré el análisis competitivo, el diseño, registro y análisis de entrevistas, y las herramientas de Needfinding, como User Personas, User Task Matrix, User Journey Mapping y Empathy Mapping. Además, desarrollé el Big Picture EventStorming y el Ubiquitous Language, permitiendo organizar y consolidar la información obtenida durante el análisis. Estas acciones contribuyeron al cumplimiento progresivo de los objetivos y entregables establecidos para el proyecto.
         <br>
-        <b>Sayago Vidal, Sebastián Leonardo</b><br>
-        <em><b>AV1</b></em><br>
-        Durante el desarrollo del avance colaboré con los integrantes del equipo mediante la coordinación y revisión de los aportes relacionados con el diseño del sistema, buscando que las diferentes partes del proyecto mantuvieran una estructura y enfoque coherentes.
-        Cumplí con las actividades asignadas dentro del plazo establecido y apoyé en la integración de los distintos aportes del equipo para completar el entregable.
-        ...<br>
-        <b>Tufiño Argüelles, Luis Angel</b><br>
-        <em><b>AV1</b></em><br>
-        - Elaboró los Wireframes, Wireflow Diagrams y Mock-ups correspondientes a los principales módulos de WashTrack y de la App Cliente, organizando el avance por pantalla para cumplir con el alcance planteado para AV1.<br>
-        - Incorporó la retroalimentación del equipo para ajustar los flujos propuestos (por ejemplo, separar el goal de asignar un repartidor del de monitorear un envío en curso), cumpliendo con los plazos acordados para esta entrega.<br>
         <em><b>TB1</b></em><br>
-        Para el Sprint 2 organicé mi trabajo en la rama `feature/Subscription&Payment`, registrando los avances del módulo de pagos y de los componentes compartidos mediante commits descriptivos. Estandaricé el formato de los identificadores en la API mock y configuré sus rutas para que todos los módulos trabajaran sobre los mismos datos. Al integrar mi rama con `develop` resolví los conflictos conservando el trabajo de mis compañeros, de modo que la versión integrada incorporara los aportes de todo el equipo.<br>
+        Fomenté un entorno colaborativo e inclusivo y aseguré el cumplimiento de metas mediante la planificación y ejecución responsable de entregables estratégicos para el proyecto. Para fortalecer la cohesión del grupo y la inclusión de cada miembro, lideré la producción del video "About the Team", asegurando que los aportes y el rol de cada integrante quedaran reflejados de forma equitativa. Asimismo, establecí metas claras y planifiqué el trabajo por fases para asumir de punta a punta el desarrollo del frontend de los bounded contexts de Tracking & Notifications y Pickups & Deliveries, cumpliendo a tiempo con la entrega de interfaces funcionales alineadas a las reglas de negocio. Finalmente, mantuve actualizada la Landing Page para reflejar el progreso continuo del equipo, garantizando el cumplimiento de los objetivos colectivos y facilitando la integración técnica del sistema.
+        <br><br>
         <em><b>AV2</b></em><br>
-        En el Sprint 3 me encargué de las secciones del informe correspondientes al Sprint 3, entre ellas Aspect Leaders and Collaborators y Development Evidence for Sprint Review, documentando la distribución de roles y el avance del equipo. Organicé mi desarrollo en la rama `feature/Subscription-&-Payments` y lo integré a `develop` mediante Pull Request, cumpliendo con los objetivos planificados para el sprint.
+        Participé activamente en la planificacion del video about the team y el video about the product, además planifique los horarios para las entrevistas de validación correpondientes a los dos segmentos objetivos. Tambien, contribuí a mantener un entorno de trabajo colaborativo e inclusivo, asegurando el cumplimiento oportuno de la parte de backend del proyecto que se me asigno, el cual fue el bounded context PickupsDeliveries.
+        <br><br>
+        <em><b>TB2</b></em><br>
+        También contribuí de manera directa a organizar el trabajo del equipo. Me encargué de dividir las tareas tomando en cuenta las fortalezas y la disponibilidad de cada integrante, para que todos participaran de forma equitativa y se sintieran parte activa del proyecto. Planifiqué los tiempos de entrega con plazos realistas y alineados con los objetivos del sprint, lo que nos permitió avanzar de forma ordenada y anticipar posibles retrasos. Al documentar los Team Collaboration Insights, reflexioné sobre la dinámica del grupo e identifiqué las prácticas de comunicación y coordinación que favorecieron un ambiente de trabajo inclusivo. Gracias a esta planificación y a la recolección oportuna de los insumos para el video final, el equipo cumplió los objetivos en los plazos establecidos. Así demostré mi capacidad para fijar metas, organizar tareas y llevarlas a término en un entorno colaborativo.
+        <br><br>
       <br>
       </td>
       <td>
@@ -650,25 +641,6 @@ Utilicé GitHub para registrar los avances mediante commits descriptivos y gesti
 <tr>
 
 </tr>
-  <tr>
-    <td rowspan="4" align="center">
-      <img src="assets/SebastiánSayago_Foto.png" alt="Foto de Sebastián" width="500"/>
-    </td>
-    <td><b>Nombre:</b> Sebastián Leonardo Sayago Vidal</td>
-  </tr>
-  <tr>
-    <td><b>Código:</b> U202422642</td>
-  </tr>
-  <tr>
-    <td>
-    <div align="Justify">
-      <b>Descripción:</b><br/>
-       Mi nombre es <b>Sebastián Leonardo Sayago Vidal</b>, estudio Ingeniería de Software en la UPC, estando presente en el 5to ciclo de la carrera.  Me considero una persona responsable al cumplir con mi trabajo asignado en el plazo respectivo. Busco que lo que tenga que hacer, se haga de la forma correcta y tenga una buena presentación y priorizar la calidad de mis resultados. 
-      <br/><br/>
-      Dentro del equipo, participo principalmente en el desarrollo técnico y la documentación del proyecto, apoyando en el diseño de la arquitectura de software, el modelado del sistema y la elaboración de los diagramas correspondientes. También colaboro en la organización y revisión de la documentación técnica, procurando que las propuestas mantengan coherencia con los requerimientos y objetivos de WashTrack.
-      </div>
-    </td>
-  </tr>
 
   <tr>
   </tr>
@@ -689,26 +661,6 @@ Utilicé GitHub para registrar los avances mediante commits descriptivos y gesti
       Dentro del equipo, me enfoco en el desarrollo de backend, aplicando principios de Domain Driven Design para mantener una lógica de negocio clara. Me considero una persona organizada y empática.
     </td>
   </tr>
-
-  <tr>
-  </tr>
-  <tr>
-    <td rowspan="4" align="center">
-      <img src="assets/Luis_Tufino.png" alt="Foto de Luis Tufiño" width="500"/>    </td>
-    <td><b>Nombre:</b> Luis Angel Tufiño Argüelles </td>
-  </tr>
-  <tr>
-    <td><b>Código:</b> U202216240 </td>
-  </tr>
-  <tr>
-    <td>
-      <b>Descripción:</b><br/>
-      Soy <b/>Luis Angel Tufiño Argüelles<</b> estudiante de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas. Me destaco por mi capacidad de análisis, enfoque en soluciones efectivas y apertura para escuchar y aplicar nuevas ideas en proyectos colaborativos. Poseo experiencia en diseño de interfaces de usuario y desarrollo web, con manejo de HTML y CSS, así como habilidades en programación con C++ y Python. Me interesa contribuir en proyectos innovadores, optimizando la experiencia del usuario y garantizando un desarrollo de software eficiente y de calidad.
-      <br/><br/>
-      Dentro del equipo, me enfoco en el diseño de interfaces y la experiencia de usuario, cuidando que cada pantalla sea clara e intuitiva antes de llevarla a código. Me considero una persona analítica y receptiva a la retroalimentación del equipo.
-    </td>
-  </tr>
-
 </table>
 
 

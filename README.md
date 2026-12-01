@@ -5761,6 +5761,17 @@ Para el Sprint 4 se seleccionaron las User Stories correspondientes a las funcio
 
 El objetivo del Sprint se encuentra enfocado en consolidar la experiencia operativa y de seguimiento, ya que el incremento esperado no consiste únicamente en añadir vistas o controles, sino en entregar un flujo completo donde **propietarios, encargados y clientes puedan operar con mayor trazabilidad, resolver incidencias de forma oportuna y cerrar el ciclo del servicio con confianza**.
 
+### 5.2.4.2. Aspect Leaders and Collaborators
+
+En esta sección, se establecen los aspectos clave del *Aspect Leaders and Collaborators* correspondiente al Sprint 4 del proyecto **WashTrack** en **DevTech**. Se incluye información como los aspectos técnicos identificados para este sprint (resolución de alertas IoT y mantenimiento, seguimiento en tiempo real de envíos, gestión de incidencias y calificaciones, exportación de reportes y administración de notificaciones), los líderes (**L**) responsables de cada aspecto y los colaboradores (**C**) que apoyan su desarrollo. A continuación se presenta el resumen de la distribución de roles por aspecto.
+
+| Team Member | Github Username | Resolución de alertas IoT y mantenimiento de equipos | Seguimiento en tiempo real de envío a domicilio | Gestión de incidencias con prendas y calificaciones | Exportación de reportes operativos y financieros | Administración de preferencias y centro de notificaciones |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Pérez Vásquez, Ariana Valeria** | `ArianaPerez34` | **L** | **L** | C | C | **L** |
+| **Ramirez Gutierrez, Gabriel** | `GabrielRamirez06` | C | C | **L** | **L** | C |
+| **Ramos Fuentes Rivera, Adriana** | `adriana832` | C | **L** | **L** | C | C |
+| **Tufiño Argüelles, Luis Angel** | `LuisTufino2` | - | - | - | - | - |
+
 
 ### 5.3. Validation Interviews
 

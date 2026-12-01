@@ -51,7 +51,7 @@ u202018427&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ramos Fuen
 **Periodo 202620**
 <br>
 
-**Noviembre 2026**
+**Diciembre 2026**
 
 </div>
 <br>

@@ -5778,11 +5778,10 @@ El Sprint 4 tiene como objetivo consolidar la operación, trazabilidad y cierre 
 
 El backlog incluye además tareas técnicas sin User Story asociada, necesarias para la estabilización, corrección de bugs, optimización de consultas, seguridad, documentación y despliegue final de la versión; ninguna de ellas suma a los Story Points del Sprint. El seguimiento se realiza en Trello, donde cada tarjeta corresponde a una Engineering Task con la etiqueta de su bounded context y avanza por las listas To-do, In-Process, To-Review y Done.
 
-<div align="center">
-  <img src="assets/Trello4.png" alt="Tablero del Sprint Backlog 4 en Trello" width="100%" />
-  <br />
-  <em>Figura. Tablero del Sprint Backlog 4 en Trello.</em>
-</div>
+![Tablero del Sprint Backlog 4 en Trello](assets/Trello4.png)
+
+*Figura. Tablero del Sprint Backlog 4 en Trello.*
+
 
 <p></p>
 

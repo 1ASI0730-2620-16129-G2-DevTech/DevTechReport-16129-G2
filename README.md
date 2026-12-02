@@ -4703,7 +4703,7 @@ La siguiente tabla presenta las User Stories asignadas al Sprint 2, los Work-ite
 ##### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
 <p align="justify">
-  Para este Sprint se documentaron 13 recursos REST simulados que cubren los nueve bounded contexts de WashTrack (Identity &amp; Access, Customer Management, Service Catalog, Order Management, Laundry Operations, Payments, Tracking &amp; Notifications, Pickups &amp; Deliveries y Dashboard). Los servicios se exponen con una API simulada (json-server) en la URL base local <code>http://localhost:3000/api/v1</code>, ya que el Web Service real aún no está desplegado. El frontend los consume mediante <code>BaseApi</code> y <code>BaseEndpoint</code> (Axios), con las rutas definidas en variables <code>VITE_&lt;RECURSO&gt;_ENDPOINT_PATH</code>.
+  Para este Sprint se documentaron 13 recursos REST simulados que cubren los nueve bounded contexts de WashTrack (Identity &amp; Access, Customer Management, Service Catalog, Order Management, Laundry Operations, Payments, Tracking &amp; Notifications, Pickups &amp; Deliveries y Dashboard). Estos servicios simulados con json-server se ejecutan localmente en <code>http://localhost:3000/api/v1</code> para las pruebas descritas en esta sección. El backend real está desplegado en Render y su documentación está disponible en <a href="https://devtech-backend-16129-g2.onrender.com/scalar/#description/introduction">Scalar</a>. El frontend consume los endpoints simulados mediante <code>BaseApi</code> y <code>BaseEndpoint</code> (Axios), con las rutas definidas en variables <code>VITE_&lt;RECURSO&gt;_ENDPOINT_PATH</code>.
 </p>
 <br>
 
@@ -4780,7 +4780,8 @@ Con json-server, GET, PUT, PATCH y DELETE responden `200 OK`, POST responde `201
 
 | Producto | Plataforma | Estado | URL |
 | --- | --- | --- | --- |
-| Web Application (frontend) | Firebase Hosting | Desplegada | [https://washtrack-eb717.web.app/login](https://washtrack-eb717.web.app/login) |
+| Web Application (frontend) | Firebase Hosting | Desplegada | [https://washtrack-g2-frontend-16129.web.app/login](https://washtrack-g2-frontend-16129.web.app/login) |
+| Web Services (backend) | Render | Desplegados | [Documentación Scalar](https://devtech-backend-16129-g2.onrender.com/scalar/#description/introduction) |
 | Web Services (Fake API) | Render | Desplegada | [https://washtrack-fake-api.onrender.com/](https://washtrack-fake-api.onrender.com/) |
 
 <br>
@@ -4807,7 +4808,9 @@ URL del repositorio (frontend): [https://github.com/1ASI0730-2620-16129-G2-DevTe
   <p></p>
 </div>
 
-URL del deploy (frontend): [washtrack-eb717.web.app](washtrack-eb717.web.app)
+URL del deploy (frontend): [https://washtrack-g2-frontend-16129.web.app/login](https://washtrack-g2-frontend-16129.web.app/login)
+
+URL de documentación del backend: [https://devtech-backend-16129-g2.onrender.com/scalar/#description/introduction](https://devtech-backend-16129-g2.onrender.com/scalar/#description/introduction)
 
 <br>
 <div align="center">
